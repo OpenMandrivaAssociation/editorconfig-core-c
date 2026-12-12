@@ -16,6 +16,7 @@ Source:		https://github.com/editorconfig/editorconfig-core-c/archive/v%{version}
 BuildRequires:	cmake
 BuildRequires:	doxygen
 BuildRequires:	pkgconfig(libpcre2-posix)
+BuildRequires:	make
 
 %description
 EditorConfig makes it easy to maintain the correct coding style when switching
